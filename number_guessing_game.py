@@ -1,10 +1,10 @@
 # Number Guessing Game - my first Python project
 import random
 
-secret = random.randint(1, 70)   # the computer picks a number from 1 to 20
+secret = random.randint(1, 70)   # the computer picks a number from 1 to 70
 tries = 0
 
-print("I'm thinking of a number between 1 and 20.")
+print("I'm thinking of a number between 1 and 70.")
 
 while True:
     guess = int(input("Your guess: "))
