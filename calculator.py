@@ -13,6 +13,9 @@ def divide(a, b):
     if b == 0:
         return "Error: you cannot divide by zero"
     return a / b
+    
+ def power(a, b):
+    return a ** b
 
 print("Simple Calculator")
 a = float(input("First number: "))
